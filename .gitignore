@@ -148,3 +148,5 @@ pytest.ini
 mypy.ini
 requirements.txt
 ruff.toml
+uv.lock
+pyproject.toml

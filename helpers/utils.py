@@ -1,4 +1,8 @@
-"""Utilities module for aoc"""
+"""Utilities reference pad for aoc.
+
+NOTE: DO NOT IMPORT FROM THIS MODULE. Copy and paste anything required
+directly into the day's solution so that any dependencies are all external.
+"""
 
 import re
 
@@ -41,21 +45,6 @@ def positive_ints(s: str) -> list[int]:
 
 # VECTORS
 
-# Complex number vectors
-
-# real horizontal, right positive, left negative
-# j imag vertical, down positive, up negative
-VECS = (
-    -1j,  # up
-    1 - 1j,  # up right
-    1,  # right
-    1 + 1j,  # down right
-    1j,  # down
-    -1 + 1j,  # down left
-    -1,  # left
-    -1 - 1j,  # up left
-)
-
 # Direction vectors
 UP = (0, -1)
 DOWN = (0, 1)
@@ -96,6 +85,17 @@ DOWN_L = -1 + 1j
 DOWN_R = 1 + 1j
 VECS = (UP, DOWN, LEFT, RIGHT, UP_L, UP_R, DOWN_L, DOWN_R)
 
+# or
+VECS = (
+    -1j,  # up
+    1 - 1j,  # up right
+    1,  # right
+    1 + 1j,  # down right
+    1j,  # down
+    -1 + 1j,  # down left
+    -1,  # left
+    -1 - 1j,  # up left
+)
 
 # Create BOUNDARY around a square grid
 assert len(rows) == len(rows[0]), (len(rows), len(rows[0]), rows)  # assert square
@@ -155,3 +155,7 @@ def find_pattern(vals: list) -> list:
             if vals_end == vals[: len(vals_end)]:
                 return vals[:lgn]
     return []
+
+raise Exception(
+    "Do not import `utils`. Copy and Paste any required code."
+)

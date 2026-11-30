@@ -3,11 +3,17 @@
 
 My original [advent-of-code](https://adventofcode.com/) solutions in Python, tidied to varing degrees. (Since 2025 I've also solved [here](https://github.com/maread99/aoc-rust/tree/main) in Rust.)
 
-I aim for intelligible solutions and will usually solve parts a and b separately. I won't force a combined solution at the expense of intelligibility, although I might use or add one (**_comb**) if part b is a natural evolution of part a or if part a can be easily extracted from part b.
+I aim for intelligible solutions and will usually solve parts a and b separately. I won't force a combined solution at the expense of intelligibility, although I might use or add one (**_comb**) if part b is a natural evolution of part a or if part a can be easily extracted from part b. I don't use AI for these.
 
-After solving I might write a **rev**ised version to learn a better way of doing it or an **alt**ernative version to learn a different way of doing it (references included where these were inspired by someone else's solution).
+After solving I might write a **rev**ised version to learn a better way of doing it or an **alt**ernative version to learn a different way of doing it (references included where these were inspired by someone else's solution). For these I might (from 2026) use AI for learning purposes - to explore ideas and for explanations; although my intention is to always write the code, and if I don't, I'll document what I didn't write.
 
 The README for each year serves as a reference of the key features of each solution.
+
+[2026](https://github.com/maread99/aoc/blob/main/2026/README.md)
+[2025](https://github.com/maread99/aoc/blob/main/2025/README.md)
+[2024](https://github.com/maread99/aoc/blob/main/2024/README.md)
+[2023](https://github.com/maread99/aoc/blob/main/2023/README.md)
+[2022](https://github.com/maread99/aoc/blob/main/2022/README.md)
 
 ## Useful references
 > :information_source: Last revised references Dec 2025
