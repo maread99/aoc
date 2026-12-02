@@ -6,11 +6,13 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 
 ### Summary of key features of solutions
 
-[1](./01.py) #counter
+[1](./01.py) #counter  
+
+[2](./02.py) #counter  
+[2_alt](./02_alt.py) #modulo  &nbsp;#counter  
+
 
 <!--
-[2](./02.py) #patterns &nbsp;#iteration  
-
 [3](./03.py) #iteration &nbsp;#max  
 [3_rev](./03_rev.py) #iteration &nbsp;#max  
 
