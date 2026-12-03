@@ -11,7 +11,9 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 [2](./02.py) #counter  
 [2_alt](./02_alt.py) #modulo  &nbsp;#counter  
 
-[3](./03.py) #grid  &nbsp;#sets  
+[3](./03.py) #grid  
+[3_rev](./03_rev.py) #grid  &nbsp;#combinations  &nbsp;#sets  
+[3_rev2](./03_rev2.py) #grid  
 
 <!--
 [4](./04.py) #sets &nbsp;#grid  

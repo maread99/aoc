@@ -18,9 +18,17 @@ part 1 and using it in part 2.
 I feel that this was quite invovled for a day 3 of 12 puzzle. Left me
 wondering if there's a simpler approach that I didn't see...
 
+POST_NOTE: part b shouldn't have to account for double counting. It double
+counts actual squares as a result of ill-defining two sequential corners of
+each actaul square - by considering two trees in the same row as a possible
+square and then two trees in the same column as a different possible
+square. See 03_rev2.py for a revised version. Also, see 03_rev.py for a
+simpler version which uses `itertools.combinations` to evaluate possible
+sequential corners.
+
 total: 1hr 48mins
 8350
-#grid  #sets
+#grid
 """
 
 from aocd import get_data
