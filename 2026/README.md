@@ -15,9 +15,10 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 [3_rev](./03_rev.py) #grid  &nbsp;#combinations  &nbsp;#sets  
 [3_rev2](./03_rev2.py) #grid  
 
-<!--
-[4](./04.py) #sets &nbsp;#grid  
+[4](./04.py) #sets  &nbsp;#batching  &nbsp;#zip  
+[4_rev](./04_rev.py) #sets  &nbsp;#batching  &nbsp;#zip  
 
+<!--
 [5](./05.py) #intervals  
 
 [6](./06.py) #zip  
