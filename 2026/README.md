@@ -18,9 +18,9 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 [4](./04.py) #sets  &nbsp;#batching  &nbsp;#zip  
 [4_rev](./04_rev.py) #sets  &nbsp;#batching  &nbsp;#zip  
 
-<!--
-[5](./05.py) #intervals  
+[5](./05.py) #DFS  &nbsp;#product  
 
+<!--
 [6](./06.py) #zip  
 
 [7](./07.py) #recursion &nbsp;#memoization &nbsp;#iteration  
