@@ -114,6 +114,33 @@ grid = [["."] * len(rows[0]) for _ in range(len(rows))]
 # print a grid
 print("\n".join(["".join(l) for l in grid]))
 
+# flip coords about a center of a square grid with side length LEN
+def flip(coords, horiz=True) -> tuple[int, int]:
+    r, c = coords
+    if horiz:
+        return (r, LEN - 1 - c)
+    return (LEN - 1 - r, c)
+
+
+# rotate coords about a center of a square grid with side length LEN
+def rotate(coords) -> tuple[int, int]:
+    """Rotate coords 90 degrees around the center."""
+    r, c = coords
+    dr, dc = r - LEN // 2, c - LEN // 2
+    if dr <= 0 and dc >= 0:
+        r = r + abs(dr) + abs(dc)
+        c = LEN // 2 + abs(dr)
+    if dr >= 0 and dc >= 0:
+        c = c - abs(dr) - abs(dc)
+        r = LEN // 2 + abs(dc)
+    if dr >= 0 and dc <= 0:
+        r = r - abs(dr) - abs(dc)
+        c = LEN // 2 - abs(dr)
+    if dr <= 0 and dc <= 0:
+        c = c + abs(dr) + abs(dc)
+        r = LEN // 2 - abs(dc)
+    return r, c
+
 
 # BFS
 START = (0, 0)  # as required
