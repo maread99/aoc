@@ -21,13 +21,16 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 [5](./05.py) #DFS  &nbsp;#product  
 
 [6](./06.py) #grid  &nbsp;#graph  
-[6_alt](./06_alt.py)
+[6_alt](./06_alt.py)  
+
+7 still gotta try and crack part 2  
+
+[8](./08.py) #loop  
+
 
 <!--
 [7](./07.py) #recursion &nbsp;#memoization &nbsp;#iteration  
 [7_alt](./07_alt.py) #DFS &nbsp;#memoization  
-
-[8](./08.py) #stuctural-pattern-matching &nbsp;#sets  
 
 [9](./09.py) #bisect  
 [9_alt](./09_alt.py) #ranges  
