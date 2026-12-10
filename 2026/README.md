@@ -27,6 +27,10 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 
 [8](./08.py) #loop  
 
+9 still gotta try and crack part 2  
+
+[10](./10.py)  #BFS  &nbsp;#heap  
+
 
 <!--
 [7](./07.py) #recursion &nbsp;#memoization &nbsp;#iteration  
@@ -34,9 +38,6 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 
 [9](./09.py) #bisect  
 [9_alt](./09_alt.py) #ranges  
-
-[10](./10.py) #linear-algebra  
-[10](./10_rev.py) #bifurcation &nbsp;#bitmasks  
 
 [11](./11.py) #DFS &nbsp;#sets  
 [11](./11_rev.py) #DFS &nbsp;#memoization  
