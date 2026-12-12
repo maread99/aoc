@@ -31,6 +31,9 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 
 [10](./10.py)  #BFS  &nbsp;#heap  
 
+11 still gotta finish part 2  
+
+[12](./12.py)  #BFS  
 
 <!--
 [7](./07.py) #recursion &nbsp;#memoization &nbsp;#iteration  
@@ -40,6 +43,4 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 [9_alt](./09_alt.py) #ranges  
 
 [11](./11.py) #DFS &nbsp;#sets  
-[11](./11_rev.py) #DFS &nbsp;#memoization  
-
-[12](./12.py) #christmas-spirit   -->
+[11](./11_rev.py) #DFS &nbsp;#memoization  -->
