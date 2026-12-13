@@ -31,7 +31,7 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 
 [10](./10.py)  #BFS  &nbsp;#heap  
 
-11 still gotta finish part 2  
+[11](./11.py) ##binary-search  
 
 [12](./12.py)  #BFS  
 
@@ -41,6 +41,3 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 
 [9](./09.py) #bisect  
 [9_alt](./09_alt.py) #ranges  
-
-[11](./11.py) #DFS &nbsp;#sets  
-[11](./11_rev.py) #DFS &nbsp;#memoization  -->
