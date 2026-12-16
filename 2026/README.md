@@ -27,7 +27,8 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 
 [8](./08.py) #loop  
 
-9 still gotta try and crack part 2  
+[9](./09.py) #grid  &nbsp;#complex-numbers  &nbsp;#codify-rules  
+[9_vis](./09_vis.py)  
 
 [10](./10.py)  #BFS  &nbsp;#heap  
 
@@ -38,6 +39,4 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 <!--
 [7](./07.py) #recursion &nbsp;#memoization &nbsp;#iteration  
 [7_alt](./07_alt.py) #DFS &nbsp;#memoization  
-
-[9](./09.py) #bisect  
-[9_alt](./09_alt.py) #ranges  
+--!>

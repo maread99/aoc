@@ -4,6 +4,7 @@ NOTE: DO NOT IMPORT FROM THIS MODULE. Copy and paste anything required
 directly into the day's solution so that any dependencies are all external.
 """
 
+import colorama
 import re
 
 
@@ -73,6 +74,7 @@ for i in range(-1, DIM + 1):
 # Direction vectors as COMPLEX NUMBERS
 # real horizontal, right positive, left negative
 # j imag vertical, down positive, up negative
+# If going to be using a heap then DO NOT USE COMPLEX NUMBERS (can't sort them)
 UP = -1j
 DOWN = 1j
 LEFT = -1
@@ -141,6 +143,35 @@ def rotate(coords) -> tuple[int, int]:
         r = LEN // 2 - abs(dc)
     return r, c
 
+# print paths / assign tiles to type:
+# here where up, right down left are bool
+c = ""
+if not any((up, right, down, left)):
+    c += "#"
+if all((up, right, down, left)):
+    c += "┼"
+if all((up, down)) and not any((right, left)):
+    c += "│"
+if all((right, left)) and not any((up, down)):
+    c += "─"
+if all((up, right)) and not any((down, left)):
+        c += "└"
+if all((down, right)) and not any((up, left)):
+        c += "┌"
+if all((down, left)) and not any((up, right)):
+        c += "┐"
+if all((up, left)) and not any((down, right)):
+        c += "┘"
+if all((left, right, down)) and not up:
+        c += "┬"
+if all((left, right, up)) and not down:
+        c += "┴"
+if all((up, down, right)) and not left:
+        c += "├"
+if all((up, down, left)) and not right:
+        c += "┤"
+assert len(c) == 1
+
 
 # BFS
 START = (0, 0)  # as required
@@ -182,6 +213,74 @@ def find_pattern(vals: list) -> list:
             if vals_end == vals[: len(vals_end)]:
                 return vals[:lgn]
     return []
+
+# Terminal Colour using `colorama``
+colors_fore = [
+    colorama.Fore.BLACK,
+    colorama.Fore.RED,
+    colorama.Fore.GREEN,
+    colorama.Fore.YELLOW,
+    colorama.Fore.BLUE,
+    colorama.Fore.MAGENTA,
+    colorama.Fore.CYAN,
+    colorama.Fore.WHITE,
+]
+colors_fore_ex = [
+    colorama.Fore.LIGHTBLACK_EX,
+    colorama.Fore.LIGHTRED_EX,
+    colorama.Fore.LIGHTGREEN_EX,
+    colorama.Fore.LIGHTYELLOW_EX,
+    colorama.Fore.LIGHTBLUE_EX,
+    colorama.Fore.LIGHTMAGENTA_EX,
+    colorama.Fore.LIGHTCYAN_EX,
+    colorama.Fore.LIGHTWHITE_EX,
+]
+colors_fore_all = colors_fore + colors_fore_ex
+# colorama.Fore.RESET
+colors_back = [
+    colorama.Back.BLACK,
+    colorama.Back.RED,
+    colorama.Back.GREEN,
+    colorama.Back.YELLOW,
+    colorama.Back.BLUE,
+    colorama.Back.MAGENTA,
+    colorama.Back.CYAN,
+    colorama.Back.WHITE,
+]
+colors_back_ex = [
+    colorama.Back.LIGHTBLACK_EX,
+    colorama.Back.LIGHTRED_EX,
+    colorama.Back.LIGHTGREEN_EX,
+    colorama.Back.LIGHTYELLOW_EX,
+    colorama.Back.LIGHTBLUE_EX,
+    colorama.Back.LIGHTMAGENTA_EX,
+    colorama.Back.LIGHTCYAN_EX,
+    colorama.Back.LIGHTWHITE_EX,
+]
+colors_back_all = colors_back + colors_back_ex
+# colorama.Back.RESET
+colors_style = [
+    colorama.Style.DIM,
+    colorama.Style.NORMAL,
+    colorama.Style.BRIGHT,
+]
+# colorama.Style.RESET_ALL
+
+# provides for 56 different text color / bg color combinations
+colors = list(itertools.product(colors_fore, colors_back))
+
+# provides for 224 different text color / bg color combinations
+colors = list(itertools.product(colors_fore_all, colors_back_all))
+
+# remove same combinations of colors, for example yellow text on yellow background
+colors = [e for e in colors if e[0][-2] != e[1][-2]]
+colors = ["".join(e) for e in colors]
+
+# add style
+colors = list(itertools.product(colors, colors_style))
+colors = ["".join(e) for e in colors]
+# provides for 672 different color / style combinations
+
 
 raise Exception(
     "Do not import `utils`. Copy and Paste any required code."
