@@ -13,7 +13,8 @@ schematics.
 part 2:
 Still got to return to complete part 2 for three previous days..
 
-3600 (total of silver and gold stars, i.e. number how had completed 12)
+3600 (total of silver and gold stars, i.e. number who had completed 12)
+5871 (when actually completed last part of last puzzle (7) on day 18!)
 #BFS  #recursion
 """
 

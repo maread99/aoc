@@ -2,6 +2,8 @@
 
 See the [main README](https://github.com/maread99/aoc) for notes on how I go about aoc. There are also some decent references there.
 
+I did manage to get them all out with no resorting to third-party libraries. No AI use (save for asking a question in day [7](./07.py) which only served to remind me what I had previously ascertained). Day 7 was the one that sapped my Christmas spirit - took an age to get out. Also had to come back to both 9 and 11 on later days.
+
 ## Reference
 
 ### Summary of key features of solutions
@@ -23,7 +25,9 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 [6](./06.py) #grid  &nbsp;#graph  
 [6_alt](./06_alt.py)  
 
-7 still gotta try and crack part 2  
+[7](./07.py) #geometry  &nbsp;#graph  
+[7_vis](./07_vis.py)  
+[7_scratchpad](./07_scratchpad.py)  
 
 [8](./08.py) #loop  
 
@@ -35,8 +39,3 @@ See the [main README](https://github.com/maread99/aoc) for notes on how I go abo
 [11](./11.py) ##binary-search  
 
 [12](./12.py)  #BFS  
-
-<!--
-[7](./07.py) #recursion &nbsp;#memoization &nbsp;#iteration  
-[7_alt](./07_alt.py) #DFS &nbsp;#memoization  
---!>
